@@ -2,7 +2,7 @@
 
 
 a = Analysis(
-    ['C:/Users/max/polsoft.its/GitHub/2/Galaga.py'],
+    ['C:/Users/max/polsoft.its/GitHub/Galaga/Galaga.py'],
     pathex=[],
     binaries=[],
     datas=[],
@@ -36,5 +36,5 @@ exe = EXE(
     codesign_identity=None,
     entitlements_file=None,
     version='C:\\Users\\max\\.polsoft\\PyCompiler\\auto_version.txt',
-    icon=['C:\\Users\\max\\polsoft.its\\GitHub\\2\\icon.ico'],
+    icon=['C:\\Users\\max\\polsoft.its\\GitHub\\Galaga\\icon.ico'],
 )

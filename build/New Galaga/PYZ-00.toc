@@ -1,4 +1,4 @@
-('C:\\Users\\max\\polsoft.its\\GitHub\\2\\build\\New Galaga\\PYZ-00.pyz',
+('C:\\Users\\max\\polsoft.its\\GitHub\\Galaga\\build\\New Galaga\\PYZ-00.pyz',
  [('__future__',
    'C:\\Users\\max\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\__future__.py',
    'PYMODULE'),
