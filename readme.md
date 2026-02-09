@@ -1,3 +1,6 @@
+<img width="1002" height="790" alt="image" src="https://github.com/user-attachments/assets/4c0146f1-5854-4efd-9dc8-0bc02e3e474f" />
+
+
 # 🚀 Galaga: Classic Arcade Action
 
 ![Python Version](https://img.shields.io/badge/python-3.10+-blue.svg)
